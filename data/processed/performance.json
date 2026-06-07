@@ -1,0 +1,200 @@
+[
+  {
+    "cenario": "A",
+    "algoritmo": "prim",
+    "n": 5,
+    "tempo_ms": 0.003800028935074806,
+    "memoria_mb": 0.0009307861328125,
+    "operacoes": 5,
+    "custo": 11.27
+  },
+  {
+    "cenario": "A",
+    "algoritmo": "forca_bruta",
+    "n": 5,
+    "tempo_ms": 0.019000028260052204,
+    "memoria_mb": 0.00140380859375,
+    "operacoes": 28,
+    "custo": 11.27
+  },
+  {
+    "cenario": "A",
+    "algoritmo": "prim",
+    "n": 8,
+    "tempo_ms": 0.006400048732757568,
+    "memoria_mb": 0.0009918212890625,
+    "operacoes": 9,
+    "custo": 17.83
+  },
+  {
+    "cenario": "A",
+    "algoritmo": "forca_bruta",
+    "n": 8,
+    "tempo_ms": 0.07740000728517771,
+    "memoria_mb": 0.00206756591796875,
+    "operacoes": 145,
+    "custo": 17.83
+  },
+  {
+    "cenario": "A",
+    "algoritmo": "prim",
+    "n": 10,
+    "tempo_ms": 0.007899943739175797,
+    "memoria_mb": 0.0011444091796875,
+    "operacoes": 12,
+    "custo": 21.58
+  },
+  {
+    "cenario": "A",
+    "algoritmo": "forca_bruta",
+    "n": 10,
+    "tempo_ms": 0.4741000011563301,
+    "memoria_mb": 0.00226593017578125,
+    "operacoes": 967,
+    "custo": 21.580000000000002
+  },
+  {
+    "cenario": "A",
+    "algoritmo": "prim",
+    "n": 12,
+    "tempo_ms": 0.009899958968162537,
+    "memoria_mb": 0.0011444091796875,
+    "operacoes": 14,
+    "custo": 27.200000000000003
+  },
+  {
+    "cenario": "A",
+    "algoritmo": "forca_bruta",
+    "n": 12,
+    "tempo_ms": 0.7054000161588192,
+    "memoria_mb": 0.00283050537109375,
+    "operacoes": 1490,
+    "custo": 27.2
+  },
+  {
+    "cenario": "A",
+    "algoritmo": "prim",
+    "n": 20,
+    "tempo_ms": 0.017200014553964138,
+    "memoria_mb": 0.0033111572265625,
+    "operacoes": 25,
+    "custo": 50.83
+  },
+  {
+    "cenario": "A",
+    "algoritmo": "prim",
+    "n": 50,
+    "tempo_ms": 0.05110003985464573,
+    "memoria_mb": 0.0036163330078125,
+    "operacoes": 64,
+    "custo": 133.12
+  },
+  {
+    "cenario": "A",
+    "algoritmo": "prim",
+    "n": 100,
+    "tempo_ms": 0.09839993435889482,
+    "memoria_mb": 0.0122528076171875,
+    "operacoes": 128,
+    "custo": 259.14
+  },
+  {
+    "cenario": "C",
+    "algoritmo": "prim",
+    "n": 5,
+    "tempo_ms": 0.003800028935074806,
+    "memoria_mb": 0.0009307861328125,
+    "operacoes": 5,
+    "custo": 1194.35
+  },
+  {
+    "cenario": "C",
+    "algoritmo": "forca_bruta",
+    "n": 5,
+    "tempo_ms": 0.01750001683831215,
+    "memoria_mb": 0.001068115234375,
+    "operacoes": 27,
+    "custo": 1194.35
+  },
+  {
+    "cenario": "C",
+    "algoritmo": "prim",
+    "n": 8,
+    "tempo_ms": 0.006199930794537067,
+    "memoria_mb": 0.0009918212890625,
+    "operacoes": 9,
+    "custo": 3032.1400000000003
+  },
+  {
+    "cenario": "C",
+    "algoritmo": "forca_bruta",
+    "n": 8,
+    "tempo_ms": 0.07369997911155224,
+    "memoria_mb": 0.0012969970703125,
+    "operacoes": 145,
+    "custo": 3032.140000000001
+  },
+  {
+    "cenario": "C",
+    "algoritmo": "prim",
+    "n": 10,
+    "tempo_ms": 0.008100061677396297,
+    "memoria_mb": 0.0011138916015625,
+    "operacoes": 12,
+    "custo": 3657.3199999999997
+  },
+  {
+    "cenario": "C",
+    "algoritmo": "forca_bruta",
+    "n": 10,
+    "tempo_ms": 0.3491999814286828,
+    "memoria_mb": 0.00136566162109375,
+    "operacoes": 722,
+    "custo": 3657.3199999999997
+  },
+  {
+    "cenario": "C",
+    "algoritmo": "prim",
+    "n": 12,
+    "tempo_ms": 0.009999959729611874,
+    "memoria_mb": 0.0011444091796875,
+    "operacoes": 14,
+    "custo": 4619.349999999999
+  },
+  {
+    "cenario": "C",
+    "algoritmo": "forca_bruta",
+    "n": 12,
+    "tempo_ms": 0.4715999821200967,
+    "memoria_mb": 0.00177764892578125,
+    "operacoes": 974,
+    "custo": 4619.349999999999
+  },
+  {
+    "cenario": "C",
+    "algoritmo": "prim",
+    "n": 20,
+    "tempo_ms": 0.017600017599761486,
+    "memoria_mb": 0.0032196044921875,
+    "operacoes": 25,
+    "custo": 7057.37
+  },
+  {
+    "cenario": "C",
+    "algoritmo": "prim",
+    "n": 50,
+    "tempo_ms": 0.04640000406652689,
+    "memoria_mb": 0.0036468505859375,
+    "operacoes": 64,
+    "custo": 18618.25
+  },
+  {
+    "cenario": "C",
+    "algoritmo": "prim",
+    "n": 100,
+    "tempo_ms": 0.0977999297901988,
+    "memoria_mb": 0.0123443603515625,
+    "operacoes": 128,
+    "custo": 36106.729999999996
+  }
+]
