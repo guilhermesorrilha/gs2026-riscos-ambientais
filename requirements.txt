@@ -1,0 +1,10 @@
+# Dependencias Python do projeto.
+# Instale tudo de uma vez com:  py -m pip install -r requirements.txt
+#
+# Observacao: as ESTRUTURAS DE DADOS (Grafo, BST) e os ALGORITMOS (Forca Bruta,
+# Prim) foram implementados DO ZERO, sem bibliotecas externas. As libs abaixo
+# servem apenas para gerar as FIGURAS e rodar os TESTES.
+
+matplotlib>=3.10        # geracao das figuras (graficos e desenhos)
+networkx>=3.6           # desenho do grafo de municipios com a MST destacada
+pytest>=8.0             # testes automatizados
